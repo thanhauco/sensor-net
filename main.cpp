@@ -7,6 +7,6 @@ int main() {
     for(int i=0; i<10; ++i) {
         mgr.add(sim.generate());
     }
-    std::cout << "Simulated 10 readings" << std::endl;
+    std::cout << "Average: " << mgr.getAverage() << std::endl;
     return 0; 
 }
