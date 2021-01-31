@@ -6,4 +6,5 @@ class SensorManager {
 public:
     void add(SensorData d);
     double getAverage();
+    const std::vector<SensorData>& getData() const { return data; }
 };
