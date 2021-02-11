@@ -1,10 +1,12 @@
 #pragma once
 #include <vector>
+#include <mutex>
 #include "sensor.h"
 class SensorManager {
     std::vector<SensorData> data;
+    std::mutex mtx;
 public:
     void add(SensorData d);
     double getAverage();
-    const std::vector<SensorData>& getData() const { return data; }
+    std::vector<SensorData> getData();
 };
