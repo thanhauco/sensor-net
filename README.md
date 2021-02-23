@@ -1,2 +1,10 @@
 # Sensor Net
-IoT sensor data collector.
+
+## Features
+- Data Collection
+- Simulation
+- Aggregation
+- Alerting
+- CSV Storage
+- Thread-safe Manager
+- Network Mock
