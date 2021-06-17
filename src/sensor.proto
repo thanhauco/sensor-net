@@ -1,0 +1,5 @@
+syntax = "proto3";
+message SensorData {
+    int32 id = 1;
+    double value = 2;
+}
