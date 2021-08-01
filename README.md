@@ -1,19 +1,13 @@
 # Sensor Net
 
 ## Features
-- Data Collection
-- Simulation
-- Aggregation
-- Alerting
-- CSV Storage
-- Thread-safe Manager
-- Network Mock
-- MQTT Client
-- Compression
-- SSL Support
-- TensorFlow Lite AI
-- CoAP Protocol
-- ImGui Dashboard
+- Enterprise V3 Features
+- Google Test & Benchmark
+- Boost ASIO
+- Protobuf & SQLite
+- Spdlog & CLI11
+- OpenMP & SIMD
+- C++20 Coroutines
 
 ## Status
-Enterprise Ready V3.
+Enterprise Scale V4.
