@@ -1,13 +1,12 @@
 # Sensor Net
 
 ## Features
-- Enterprise V3 Features
-- Google Test & Benchmark
-- Boost ASIO
-- Protobuf & SQLite
-- Spdlog & CLI11
-- OpenMP & SIMD
-- C++20 Coroutines
+- Enterprise V4 Features
+- C++20 Modules
+- GitHub Actions
+- Vcpkg
+- Catch2 & Trompeloeil
+- Prometheus & OpenTelemetry
 
 ## Status
-Enterprise Scale V4.
+Modernized V5 (2022).
